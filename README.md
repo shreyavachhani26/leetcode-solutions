@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [3719-longest-balanced-subarray-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/3719-longest-balanced-subarray-i) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -26,14 +27,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [3719-longest-balanced-subarray-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/3719-longest-balanced-subarray-i) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Segment Tree
 |  |
 | ------- |
 | [3719-longest-balanced-subarray-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/3719-longest-balanced-subarray-i) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Prefix Sum
 |  |
 | ------- |
 | [3719-longest-balanced-subarray-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/3719-longest-balanced-subarray-i) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Sorting
 |  |
 | ------- |
@@ -85,4 +89,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
+## Merge Sort
+|  |
+| ------- |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 <!---LeetCode Topics End-->

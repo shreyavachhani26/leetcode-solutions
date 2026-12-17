@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0324-wiggle-sort-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0427-construct-quad-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0427-construct-quad-tree) |
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [3719-longest-balanced-subarray-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/3719-longest-balanced-subarray-i) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0372-super-pow](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0372-super-pow) |
+| [0427-construct-quad-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0427-construct-quad-tree) |
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [3719-longest-balanced-subarray-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/3719-longest-balanced-subarray-i) |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0427-construct-quad-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0427-construct-quad-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -139,4 +142,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0427-construct-quad-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0427-construct-quad-tree) |
 <!---LeetCode Topics End-->

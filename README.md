@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0372-super-pow](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0372-super-pow) |
 | [0427-construct-quad-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0427-construct-quad-tree) |
+| [0558-logical-or-of-two-binary-grids-represented-as-quad-trees](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0558-logical-or-of-two-binary-grids-represented-as-quad-trees) |
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [3719-longest-balanced-subarray-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/3719-longest-balanced-subarray-i) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0427-construct-quad-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0427-construct-quad-tree) |
+| [0558-logical-or-of-two-binary-grids-represented-as-quad-trees](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0558-logical-or-of-two-binary-grids-represented-as-quad-trees) |
 ## Binary Search Tree
 |  |
 | ------- |

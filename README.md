@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1323-maximum-69-number](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1323-maximum-69-number) |
 | [1382-balance-a-binary-search-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
 ## String
 |  |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0372-super-pow](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0372-super-pow) |
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1323-maximum-69-number](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1323-maximum-69-number) |
 ## Geometry
 |  |
 | ------- |

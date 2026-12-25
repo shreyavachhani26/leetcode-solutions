@@ -1,6 +1,6 @@
 class Solution:
     def largestPerimeter(self, nums: list[int]) -> int:
-       
+        
         nums.sort(reverse=True)
 
         for i in range(len(nums) - 2):
@@ -12,4 +12,4 @@ class Solution:
             if b + c > a:
                 return a + b + c
 
-        return 0 
+        return 0

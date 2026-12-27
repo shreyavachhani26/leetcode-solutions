@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1323-maximum-69-number) |
 | [1382-balance-a-binary-search-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1903-largest-odd-number-in-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2027-minimum-moves-to-convert-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/2027-minimum-moves-to-convert-string) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0942-di-string-match) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2027-minimum-moves-to-convert-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/2027-minimum-moves-to-convert-string) |

@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1247-minimum-swaps-to-make-strings-equal](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1323-maximum-69-number](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1323-maximum-69-number) |
 | [1382-balance-a-binary-search-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0942-di-string-match) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1247-minimum-swaps-to-make-strings-equal](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1247-minimum-swaps-to-make-strings-equal](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1323-maximum-69-number](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1323-maximum-69-number) |
 | [1903-largest-odd-number-in-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Geometry

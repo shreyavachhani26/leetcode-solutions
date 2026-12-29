@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1262-greatest-sum-divisible-by-three](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1710-maximum-units-on-a-truck](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1738-find-kth-largest-xor-coordinate-value) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1262-greatest-sum-divisible-by-three](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1710-maximum-units-on-a-truck](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1738-find-kth-largest-xor-coordinate-value) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1247-minimum-swaps-to-make-strings-equal) |
+| [1262-greatest-sum-divisible-by-three](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1323-maximum-69-number](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1323-maximum-69-number) |
 | [1382-balance-a-binary-search-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
@@ -291,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0397-integer-replacement](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0397-integer-replacement) |
 | [0435-non-overlapping-intervals](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0646-maximum-length-of-pair-chain](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0646-maximum-length-of-pair-chain) |
+| [1262-greatest-sum-divisible-by-three](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1262-greatest-sum-divisible-by-three) |
 ## Simulation
 |  |
 | ------- |

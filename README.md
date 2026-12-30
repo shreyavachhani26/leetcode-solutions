@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0954-array-of-doubled-pairs](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0954-array-of-doubled-pairs) |
 | [1338-reduce-array-size-to-the-half](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1338-reduce-array-size-to-the-half) |
+| [1400-construct-k-palindrome-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1400-construct-k-palindrome-strings) |
 | [3719-longest-balanced-subarray-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/3719-longest-balanced-subarray-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Divide and Conquer
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1328-break-a-palindrome](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 | [1338-reduce-array-size-to-the-half](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1338-reduce-array-size-to-the-half) |
 | [1382-balance-a-binary-search-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
+| [1400-construct-k-palindrome-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1400-construct-k-palindrome-strings) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1710-maximum-units-on-a-truck](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1328-break-a-palindrome](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1328-break-a-palindrome) |
+| [1400-construct-k-palindrome-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1400-construct-k-palindrome-strings) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
@@ -213,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1400-construct-k-palindrome-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1400-construct-k-palindrome-strings) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Math
 |  |

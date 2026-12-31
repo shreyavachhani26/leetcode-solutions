@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0624-maximum-distance-in-arrays) |
 | [0646-maximum-length-of-pair-chain](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0646-maximum-length-of-pair-chain) |
+| [0670-maximum-swap](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0670-maximum-swap) |
 | [0680-valid-palindrome-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0846-hand-of-straights](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0860-lemonade-change) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0372-super-pow](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0372-super-pow) |
+| [0670-maximum-swap](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0670-maximum-swap) |
 | [0910-smallest-range-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0910-smallest-range-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |

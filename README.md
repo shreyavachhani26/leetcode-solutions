@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0624-maximum-distance-in-arrays) |
 | [0646-maximum-length-of-pair-chain](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0646-maximum-length-of-pair-chain) |
+| [0781-rabbits-in-forest](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0781-rabbits-in-forest) |
 | [0846-hand-of-straights](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0409-longest-palindrome](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [0621-task-scheduler](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0621-task-scheduler) |
+| [0781-rabbits-in-forest](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0781-rabbits-in-forest) |
 | [0846-hand-of-straights](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0954-array-of-doubled-pairs](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0954-array-of-doubled-pairs) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0670-maximum-swap](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0670-maximum-swap) |
 | [0680-valid-palindrome-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
+| [0781-rabbits-in-forest](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0781-rabbits-in-forest) |
 | [0846-hand-of-straights](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0910-smallest-range-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0910-smallest-range-ii) |
@@ -236,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0372-super-pow](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0372-super-pow) |
 | [0670-maximum-swap](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0670-maximum-swap) |
+| [0781-rabbits-in-forest](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0781-rabbits-in-forest) |
 | [0910-smallest-range-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0910-smallest-range-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |

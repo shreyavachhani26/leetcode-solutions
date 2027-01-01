@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0781-rabbits-in-forest) |
 | [0846-hand-of-straights](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0860-lemonade-change) |
+| [0861-score-after-flipping-matrix](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0861-score-after-flipping-matrix) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0910-smallest-range-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0910-smallest-range-ii) |
 | [0942-di-string-match](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0942-di-string-match) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0781-rabbits-in-forest) |
 | [0846-hand-of-straights](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0860-lemonade-change) |
+| [0861-score-after-flipping-matrix](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0861-score-after-flipping-matrix) |
 | [0910-smallest-range-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0910-smallest-range-ii) |
 | [0942-di-string-match](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0942-di-string-match) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0427-construct-quad-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0427-construct-quad-tree) |
+| [0861-score-after-flipping-matrix](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0861-score-after-flipping-matrix) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 ## Dynamic Programming
 |  |
@@ -337,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0397-integer-replacement) |
+| [0861-score-after-flipping-matrix](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0861-score-after-flipping-matrix) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 ## Sliding Window
 |  |

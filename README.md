@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1262-greatest-sum-divisible-by-three](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1338-reduce-array-size-to-the-half](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1338-reduce-array-size-to-the-half) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 | [1710-maximum-units-on-a-truck](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1405-longest-happy-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1405-longest-happy-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 | [1710-maximum-units-on-a-truck](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0427-construct-quad-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0427-construct-quad-tree) |
 | [0861-score-after-flipping-matrix](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0861-score-after-flipping-matrix) |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 ## Dynamic Programming
 |  |
@@ -400,4 +403,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1029-two-city-scheduling) |
+## Flow Network
+|  |
+| ------- |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 <!---LeetCode Topics End-->

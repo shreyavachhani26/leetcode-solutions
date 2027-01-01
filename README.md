@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1338-reduce-array-size-to-the-half](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1338-reduce-array-size-to-the-half) |
+| [1405-longest-happy-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1405-longest-happy-string) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Quickselect
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1382-balance-a-binary-search-tree](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
 | [1400-construct-k-palindrome-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1400-construct-k-palindrome-strings) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [1405-longest-happy-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1405-longest-happy-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1710-maximum-units-on-a-truck](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1328-break-a-palindrome](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 | [1400-construct-k-palindrome-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1400-construct-k-palindrome-strings) |
+| [1405-longest-happy-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1405-longest-happy-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |

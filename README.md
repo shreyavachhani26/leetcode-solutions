@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1710-maximum-units-on-a-truck](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1717-maximum-score-from-removing-substrings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1717-maximum-score-from-removing-substrings) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
+| [1754-largest-merge-of-two-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1903-largest-odd-number-in-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2027-minimum-moves-to-convert-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/2027-minimum-moves-to-convert-string) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1717-maximum-score-from-removing-substrings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1717-maximum-score-from-removing-substrings) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
+| [1754-largest-merge-of-two-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 | [1903-largest-odd-number-in-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2027-minimum-moves-to-convert-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/2027-minimum-moves-to-convert-string) |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0942-di-string-match) |
 | [0969-pancake-sorting](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0969-pancake-sorting) |
+| [1754-largest-merge-of-two-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1754-largest-merge-of-two-strings) |
 ## Matrix
 |  |
 | ------- |

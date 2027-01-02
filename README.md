@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 | [1705-maximum-number-of-eaten-apples](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1705-maximum-number-of-eaten-apples) |
 | [1710-maximum-units-on-a-truck](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [1717-maximum-score-from-removing-substrings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1717-maximum-score-from-removing-substrings) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1903-largest-odd-number-in-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1400-construct-k-palindrome-strings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1400-construct-k-palindrome-strings) |
 | [1405-longest-happy-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1405-longest-happy-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1717-maximum-score-from-removing-substrings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1717-maximum-score-from-removing-substrings) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1717-maximum-score-from-removing-substrings](https://github.com/shreyavachhani26/leetcode-solutions/tree/master/1717-maximum-score-from-removing-substrings) |
 ## Monotonic Stack
 |  |
 | ------- |
